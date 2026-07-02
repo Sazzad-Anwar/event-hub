@@ -1,0 +1,64 @@
+{
+  "events": [
+    {
+      "id": 1,
+      "title": "Live Concert: The Symphony of Stars",
+      "date": "July 16, 2026",
+      "time": "10:00 AM",
+      "location": "New York City, Central Park",
+      "price": "$49.99",
+      "description": "An evening of live music, dazzling lights, and unforgettable performances.",
+      "imageUrl": "/event-1.jpg",
+      "isFeatured": true,
+      "isTopPick": true
+    },
+    {
+      "id": 2,
+      "title": "Art Exhibition: Colors of Imagination",
+      "date": "July 8, 2026",
+      "time": "2:00 PM",
+      "location": "Los Angeles, Art Gallery",
+      "price": "$29.99",
+      "description": "Explore bold colors, modern art, and inspiring installations.",
+      "imageUrl": "/event-2.jpg",
+      "isFeatured": true,
+      "isTopPick": false
+    },
+    {
+      "id": 3,
+      "title": "Tech Conference 2024",
+      "date": "July 18, 2026",
+      "time": "9:00 AM",
+      "location": "San Francisco, Convention Center",
+      "price": "$199.99",
+      "description": "Meet innovators and discover the latest ideas shaping the future.",
+      "imageUrl": "/event-3.jpg",
+      "isFeatured": true,
+      "isTopPick": false
+    },
+    {
+      "id": 4,
+      "title": "Food Festival: Taste of the World",
+      "date": "July 5, 2026",
+      "time": "12:00 PM",
+      "location": "Chicago, Millennium Park",
+      "price": "$19.99",
+      "description": "Sample global flavors, street food, and live entertainment.",
+      "imageUrl": "/event-4.jpg",
+      "isFeatured": true,
+      "isTopPick": false
+    },
+    {
+      "id": 5,
+      "title": "Marathon 2024: Run for a Cause",
+      "date": "July 20, 2026",
+      "time": "6:00 AM",
+      "location": "Boston, City Streets",
+      "price": "$59.99",
+      "description": "Join runners of all levels for a meaningful community challenge.",
+      "imageUrl": "/event-5.jpg",
+      "isFeatured": true,
+      "isTopPick": false
+    }
+  ]
+}
